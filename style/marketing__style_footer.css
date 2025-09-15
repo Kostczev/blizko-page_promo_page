@@ -1,0 +1,112 @@
+.footer {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+
+  .footer__desktop {
+    display: flex;
+    gap: 48px;
+  }
+  .footer__title {
+    margin-bottom: 12px;
+  }
+  .footer__link {
+   padding: 4px 0;
+  }
+  .footer__button {
+   margin-bottom: 16px;
+   display: block;
+  }
+  .footer__policy {
+   margin-top: -4px;
+  }
+  
+  .footer_mob {
+    display: none;
+  }
+
+  @media (max-width: 1023px) {
+    .footer__desktop {
+      display: none;
+    }
+    .footer_mob {
+      display: block;
+    }
+
+    .footer__links-group:not(:last-child) {
+      margin-bottom: 8px;
+    }
+    .footer__details:focus {
+      background: var(--color-grey-bg);
+    }
+    .footer__symmary {
+      color: var(--color_basic-black);
+      position: relative;
+      font-size: 16px;
+      line-height: 20px;
+      font-weight: 700;
+      padding: 8px 36px 8px 0px;
+      list-style: none;
+      cursor: pointer;
+    }
+    .footer__symmary::-webkit-details-marker {
+      display: none;
+    }
+    .footer__symmary::after {
+      content: "";
+      position: absolute;
+      top: 8px;
+      right: 0;
+      height: 20px;
+      width: 20px;
+      transition: all 0.3 ease-in-out;
+      background: var(--color_basic-black);
+      -webkit-mask-size: contain;
+      mask-size: contain;
+      -webkit-mask-repeat: no-repeat;
+      mask-repeat: no-repeat;
+      mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_arrow-opener.svg);
+      -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_arrow-opener.svg);
+    }
+    .footer__details[open] .footer__symmary::after {
+      transform: rotateZ(180deg);
+    }
+    .footer__summary:focus::after {
+      background: var(--color_brand-red);
+    }
+
+    .footer__remaining-questions-text {
+      margin-top: 4px;
+      margin-bottom: 12px;
+      font-size: 16px;
+      line-height: 20px;
+      font-family: "Inter", sans-serif;
+    }
+    .footer__contacts {
+      display: flex;
+      column-gap: 24px;
+      row-gap: 8px;
+      margin-bottom: 12px;
+      align-items: center;
+    }
+    .footer__contacts-phone {
+      position: relative;
+      padding-left: 16px;
+      min-width: 116px;
+    }
+    .footer__contacts-phone::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 10px;
+      background: url(https://stblizko.ru/assets/cms_assets/m-icon-phone.svg)
+        left / auto no-repeat;
+    }
+  }
+  @media (max-width: 700px) {
+   .footer {
+      margin-bottom: 8px;
+   }
+  }

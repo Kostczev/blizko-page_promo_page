@@ -1,0 +1,19 @@
+.link,
+.link_underline {
+  color: var(--color_basic-black);
+  display: inline-block;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+.link:hover {
+  color: black;
+}
+.link:focus {
+  color: var(--color_brand-red);
+}
+.link:active {
+  color: var(--color_brand-red);
+}
+.link_underline {
+  text-decoration: underline;
+}

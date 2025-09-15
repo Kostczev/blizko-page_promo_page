@@ -1,0 +1,1853 @@
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="robots" content="index, nofollow" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="./style/nullstyle.css" rel="stylesheet" />
+    <link href="./style/marketing__style_root.css" rel="stylesheet" />
+    <link href="./style/m_style_common.css" rel="stylesheet" />
+    <link href="./style/marketing__style_common.css" rel="stylesheet" />
+    <link href="./style/marketing__style_fonts.css" rel="stylesheet" />
+    <link href="./style/marketing__style_links.css" rel="stylesheet" />
+    <link href="./style/marketing__style_buttons.css" rel="stylesheet" />
+    <link href="./style/marketing__style_forms.css" rel="stylesheet" />
+    <link href="./style/marketing__style_lists.css" rel="stylesheet" />
+    <link href="./style/marketing__style_header.css" rel="stylesheet" />
+    <link href="./style/marketing__style_footer.css" rel="stylesheet" />
+    <link href="./style/marketing__style_fill-colors.css" rel="stylesheet" />
+    <link href="./style/marketing__style_icons-mask.css" rel="stylesheet" />
+</head>
+
+<body>
+    <header class="header">
+        <nav class="header__nav wrap-width">
+            <a class="header__logo js-page-mark" href="#?area=header_com&amp;page_com=promopages"><img alt="BLIZKO"
+                    src="https://stblizko.ru/assets/logos/logo-0b09d96de360e54a61bdffb78f34c5f4.svg"></a>
+            <div class="header__slogan">для бизнеса</div>
+            <input id="burger-header-nav" type="checkbox">
+            <label class="header__burger" for="burger-header-nav"> <span></span></label>
+            <div class="header__links">
+                <ul class="header__links_desktop">
+                    <li class="header__links-li">
+                        <a class="link text-base header__link js-page-mark js-how-to-sell"
+                            href="#sellers?area=header_com&amp;page_com=promopages">Как продавать на BLIZKO</a>
+                    </li>
+                    <li class="header__links-li">
+                        <a class="link text-base header__link js-page-mark js-price-list"
+                            href="#reklama/?area=header_com&amp;page_com=promopages">Прайс-лист</a>
+                    </li>
+                    <li class="header__links-li">
+                        <a class="link text-base header__link js-page-mark js-marketing-reviews"
+                            href="#response/?area=header_com&amp;page_com=promopages">Отзывы</a>
+                    </li>
+                    <li class="header__links-li">
+                        <a class="link text-base header__link header__phone" href="tel:+78887777555">8-888-7777-555</a>
+                    </li>
+                    <li class="header__links-li header__links-li_button">
+                        <a class="button__sm button-fill__red js-page-mark"
+                            href="#new?area=header_com&amp;page_com=promopages">Зарегистрировать компанию</a>
+                    </li>
+                </ul>
+                <ul class="header__links_mobile">
+                    <li class="header__links-li">
+                        <a class="link text-base header__link js-page-mark js-how-to-sell"
+                            href="#sell-on-BLIZKO?area=header_com&amp;page_com=promopages">Продавайте на BLIZKO</a>
+                    </li>
+                    <li class="header__links-li">
+                        <a class="link text-base header__link js-page-mark js-business-mob"
+                            href="#business-mob?area=header_com&amp;page_com=promopages">Развивайте бизнес с BLIZKO</a>
+                    </li>
+                    <li class="header__links-li">
+                        <a class="link text-base header__link js-page-mark js-price-list"
+                            href="#reklama/?area=header_com&amp;page_com=promopages">Тарифы на размещение</a>
+                    </li>
+                    <li class="header__links-li">
+                        <a class="link text-base header__link js-page-mark js-marketing-reviews"
+                            href="#response/?area=header_com&amp;page_com=promopages">Отзывы</a>
+                    </li>
+                    <li class="header__links-li">
+                        <a class="link text-base header__link js-page-mark js-marketing-reviews"
+                            href="#new?area=header_com&amp;page_com=promopages">Зарегистрировать компанию</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <style type="text/css">
+        /*правки логики кнопок, раньше был дубль*/
+        @media (max-width: 700px) {
+
+            .m-button_normal,
+            .m-button_big {
+                padding: 7px;
+            }
+        }
+
+        /*end button*/
+
+        /*правки контейнера отзывов для новой верстки*/
+        .container-review {
+            min-width: calc((100% - 20px) / 2);
+        }
+
+        @media (max-width: 1300px) {
+            .container-review {
+                min-width: 100%;
+            }
+        }
+
+        .m-review {
+            width: auto;
+        }
+    </style>
+
+    <!-- m-results -->
+    <style>
+        .m-results__item {
+            background: none;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (max-width: 700px) {
+            .m-results__item {
+                background: rgba(0, 0, 0, 0.05);
+                padding: 15px;
+            }
+        }
+    </style>
+
+    <!-- m-survey -->
+    <style>
+        .m-survey {
+            position: relative;
+            padding: 50px 0;
+            border-radius: 20px;
+        }
+
+        .m-survey::before {
+            background: #f3f4f5;
+            content: "";
+            z-index: -4;
+            top: 0;
+            bottom: 0;
+            left: calc((100vw - 100%) / -2);
+            right: calc((100vw - 100%) / -2);
+            position: absolute;
+            border-radius: 50px;
+        }
+
+        .m-survey_conyainer {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .m-survey__items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .m-survey__item {
+            min-width: calc(25% - (20px * 3 / 4));
+            max-width: calc(25% - (20px * 3 / 4));
+        }
+
+        .m-survey__item_100p {
+            min-width: 100%;
+            max-width: 100%;
+        }
+
+        .m-survey__item_bg {
+            background: #fff;
+            box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.2);
+            border-radius: 20px;
+        }
+
+        .m-survey__input-text {
+            padding: 0 1px;
+            width: 100%;
+            font-size: 16px;
+            line-height: 24px;
+        }
+
+        .m-survey__input {
+            padding: 30px;
+        }
+
+        @media (max-width: 950px) {
+            .m-survey__item {
+                min-width: calc(50% - 10px);
+                max-width: calc(50% - 10px);
+            }
+        }
+
+        @media (max-width: 700px) {
+            .m-survey {
+                padding: 15px;
+            }
+
+            .m-survey__item {
+                min-width: 100%;
+                max-width: 100%;
+            }
+
+            .m-survey__item_bg {
+                background: none;
+                border-radius: none;
+                box-shadow: none;
+            }
+
+            .m-survey__input-text {
+                border-radius: 10px;
+                padding: 8px;
+                box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.2);
+            }
+        }
+    </style>
+
+    <!-- доработка стилей форм -->
+    <style>
+        .m-form__input-rc-top-mark input[type="radio"],
+        .m-form__input-rc-top-mark input[type="checkbox"] {
+            display: none;
+        }
+
+        .m-form__input-rc-top-mark label {
+            display: inline-block;
+            cursor: pointer;
+            position: relative;
+            padding: 30px;
+            line-height: 24px;
+            font-size: 16px;
+            user-select: none;
+            width: 100%;
+            height: 100%;
+        }
+
+        .m-form__input-rc-top-mark label:before {
+            content: "";
+            z-index: 1;
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            position: absolute;
+            left: calc(50% - 15px);
+            top: -10px;
+            animation: 0.5s ease normal forwards swap-form-radio-off;
+            background: url(https://stblizko.ru/assets/cms_assets/m-radio-button-off.svg) 0 0 / cover no-repeat;
+        }
+
+        .m-form__input-rc-top-mark label::after {
+            content: "";
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            position: absolute;
+            left: calc(50% - 15px);
+            top: -10px;
+
+            border-radius: 50%;
+            background: #fff;
+        }
+
+        /* Checked */
+        .m-form__input-rc-top-mark input[type="radio"]:checked+label:before,
+        .m-form__input-rc-top-mark input[type="checkbox"]:checked+label:before {
+            animation: 0.5s ease normal forwards swap-form-radio-on;
+            background: url(https://stblizko.ru/assets/cms_assets/m-radio-button-on.svg) 0 0 / cover no-repeat;
+        }
+
+        /* Hover */
+        .m-form__input-rc-top-mark label:hover:before {
+            filter: brightness(120%);
+        }
+
+        /* Disabled */
+        .m-form__input-rc-top-mark input[type="radio"]:disabled+label:before,
+        .m-form__input-rc-top-mark input[type="checkbox"]:disabled+label:before {
+            filter: grayscale(100%);
+        }
+
+        @keyframes swap-form-radio-off {
+            0% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+
+        @keyframes swap-form-radio-on {
+            0% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .m-form__input-rc-top-mark label {
+                padding-left: 28px;
+            }
+
+            .m-form__input-rc-top-mark label:before {
+                width: 20px;
+                height: 20px;
+                left: calc(50% - 10px);
+            }
+
+            .m-form__input-rc-top-mark label::after,
+            .m-form__input-rc-top-mark label::after {
+                width: 20px;
+                height: 20px;
+                left: calc(50% - 10px);
+            }
+        }
+
+        @media (max-width: 700px) {
+
+            .m-form__input-rc-left-mark_700px input[type="radio"],
+            .m-form__input-rc-left-mark_700px input[type="checkbox"] {
+                display: none;
+            }
+
+            .m-form__input-rc-left-mark_700px label {
+                display: inline-block;
+                cursor: pointer;
+                position: relative;
+                padding: 0 0 0 10px;
+                margin-left: 20px;
+                line-height: 24px;
+                font-size: 16px;
+                user-select: none;
+                width: calc(100% - 20px);
+                height: 100%;
+            }
+
+            .m-form__input-rc-left-mark_700px label:before {
+                content: "";
+                z-index: 1;
+                display: inline-block;
+                width: 20px;
+                height: 20px;
+                position: absolute;
+                left: -20px;
+                top: 1px;
+                animation: 0.5s ease normal forwards swap-form-radio-off;
+                background: url(https://stblizko.ru/assets/cms_assets/m-radio-button-off.svg) 0 0 / cover no-repeat;
+            }
+
+            .m-form__input-rc-left-mark_700px label::after {
+                content: none;
+            }
+
+            /* Checked */
+            .m-form__input-rc-left-mark_700px input[type="radio"]:checked+label:before,
+            .m-form__input-rc-left-mark_700px input[type="checkbox"]:checked+label:before {
+                animation: 0.5s ease normal forwards swap-form-radio-on;
+                background: url(https://stblizko.ru/assets/cms_assets/m-radio-button-on.svg) 0 0 / cover no-repeat;
+            }
+
+            /* Hover */
+            .m-form__input-rc-left-mark_700px label:hover:before {
+                filter: brightness(120%);
+            }
+
+            /* Disabled */
+            .m-form__input-rc-left-mark_700px input[type="radio"]:disabled+label:before,
+            .m-form__input-rc-left-mark_700px input[type="checkbox"]:disabled+label:before {
+                filter: grayscale(100%);
+            }
+        }
+    </style>
+
+    <style>
+        .m-rewiew-in-line__button:disabled {
+            opacity: 0.5;
+        }
+
+        @media (max-width: 700px) {
+
+            .m-section_tow-column,
+            .m-section_tow-column-revers {
+                gap: 20px;
+            }
+        }
+    </style>
+
+    <style>
+        .m-ghost-switch-lement {
+            opacity: 0;
+            position: absolute;
+            width: 100%;
+        }
+
+        @keyframes open-ghost-block {
+
+            0%,
+            50% {
+                opacity: 0;
+                transform: translateX(5vw);
+            }
+
+            100% {
+                opacity: 1;
+                display: grid;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes close-ghost-block {
+            0% {
+                opacity: 1;
+                display: grid;
+                transform: translateX(0);
+            }
+
+            50%,
+            100% {
+                transform: translateX(-5vw);
+                opacity: 0;
+                display: none;
+            }
+        }
+    </style>
+
+    <!-- Первый блок -->
+    <style>
+        .m-first-screen-unit {
+            padding-bottom: 80px;
+            display: grid;
+            grid-template-areas:
+                "title img"
+                "text img"
+                "fiche1 img"
+                "fiche2 img"
+                "button img";
+            grid-template-columns: 50% 1fr;
+            column-gap: 50px;
+            position: relative;
+        }
+
+        .m-first-screen-unit::before {
+            background: #f3f4f5;
+            content: "";
+            z-index: -4;
+            top: -100px;
+            bottom: 0;
+            left: calc((100vw - 100%) / -2);
+            right: calc((100vw - 100%) / -2);
+            position: absolute;
+            border-radius: 0 0 50px 50px;
+        }
+
+        .m-first-screen-unit__title {
+            grid-area: title;
+            margin-bottom: 40px;
+        }
+
+        .m-first-screen-unit__text {
+            grid-area: text;
+            margin-bottom: 30px;
+        }
+
+        .m-first-screen-unit__fiche {
+            font-weight: 700;
+            position: relative;
+            padding-left: 35px;
+        }
+
+        .m-first-screen-unit__fiche::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 20px;
+            height: 20px;
+        }
+
+        .m-first-screen-unit__fiche_1 {
+            grid-area: fiche1;
+            margin-bottom: 20px;
+        }
+
+        .m-first-screen-unit__fiche_1::before {
+            background: url(https://stblizko.ru/assets/cms_assets/m_icon_fire.svg);
+        }
+
+        .m-first-screen-unit__fiche_2 {
+            margin-bottom: 40px;
+            grid-area: fiche2;
+        }
+
+        .m-first-screen-unit__fiche_2::before {
+            background: url(https://stblizko.ru/assets/cms_assets/m_icon_diamond.svg);
+        }
+
+        .m-first-screen-unit__button {
+            grid-area: button;
+            position: relative;
+        }
+
+        .m-first-screen-unit__button-link {
+            font-weight: 700;
+            font-size: 24px;
+            text-align: center;
+            padding: 20px;
+            border-radius: 30px;
+            position: relative;
+        }
+
+        .m-first-screen-unit__button-link::after {
+            position: absolute;
+            content: "";
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 30px;
+            box-shadow: 0 0 6px 3px #a5d8eb;
+            z-index: -2;
+            animation-direction: alternate;
+            animation-duration: 2s;
+            animation-name: anim-button-pulse;
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes anim-button-pulse {
+            from {
+                opacity: 1;
+                transform: scale(0.95, 0.85);
+            }
+
+            to {
+                opacity: 0.15;
+                transform: scale(1.1, 1.35);
+            }
+        }
+
+        .m-first-screen-unit__button-hint {
+            position: absolute;
+            right: 0;
+            bottom: -40px;
+        }
+
+        .m-first-screen-unit__button-hint-text {
+            font-size: 14px;
+            font-weight: 300;
+            padding-left: 50px;
+        }
+
+        .m-first-screen-unit__button-hint-arrow {
+            position: absolute;
+            bottom: 7px;
+            left: 0;
+            transform: rotate(45deg);
+        }
+
+        .m-first-screen-unit__img {
+            grid-area: img;
+            background: url(https://st31.stblizko.ru/images/useful_links/000/104/296_original.png?1696850579) center / cover no-repeat;
+            border-radius: 60px;
+        }
+
+        @media (min-width: 1450px) {
+            .m-first-screen-unit {
+                padding-bottom: 90px;
+            }
+        }
+
+        @media (max-width: 1000px) {
+            .m-first-screen-unit__title {
+                margin-bottom: 30px;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .m-first-screen-unit {
+                grid-template-areas:
+                    "img"
+                    "title"
+                    "text"
+                    "fiche1"
+                    "fiche2"
+                    "button";
+                grid-template-columns: 1fr;
+                column-gap: 0px;
+            }
+
+            .m-first-screen-unit__title {
+                margin-bottom: 30px;
+            }
+
+            .m-first-screen-unit__img {
+                background: url(https://st31.stblizko.ru/images/useful_links/000/104/296_original.png?1696850579) center / cover no-repeat;
+                border-radius: 40px;
+                height: 200px;
+                margin-bottom: 30px;
+            }
+
+            .m-first-screen-unit__button-link {
+                padding: 7px;
+            }
+
+            .m-first-screen-unit__button-hint {
+                right: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .m-first-screen-unit {
+                padding-bottom: 60px;
+            }
+
+            .m-first-screen-unit__button-hint {
+                right: 0px;
+                left: 30px;
+            }
+        }
+    </style>
+
+    <style>
+        .m-for-which-tasks__checkbox {
+            position: relative;
+            padding: 20px 20px 30px 70px;
+        }
+
+        .m-for-which-tasks__checkbox::before {
+            position: absolute;
+            content: "";
+            background: url(https://st31.stblizko.ru/images/useful_links/000/104/297_original.png?1696851960) center / cover;
+            width: 30px;
+            height: 30px;
+            left: 20px;
+            top: 20px;
+        }
+
+        @media (max-width: 700px) {
+            .m-for-which-tasks__checkbox {
+                position: relative;
+                padding: 15px 15px 20px 50px;
+            }
+
+            .m-for-which-tasks__checkbox::before {
+                width: 20px;
+                height: 20px;
+                left: 15px;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .m-section_tow-column-revers_one-for-800px {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .m-attention-sign-block {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .m-attention-sign-block_img {
+            width: 80px;
+        }
+
+        @media (max-width: 700px) {
+            .m-attention-sign-block_img {
+                width: 60px;
+            }
+        }
+    </style>
+
+
+    <!-- hover -->
+    <style>
+        .m-scale-on-hover_105 {
+            transition: all 0.3s ease;
+            cursor: default;
+        }
+
+        .m-scale-on-hover_105:hover {
+            transform: scale(1.05);
+        }
+    </style>
+
+    <!-- 2е колонки в 2х колонках -->
+    <style>
+        .m-tow-column__in-two-column {
+            display: flex;
+        }
+
+        .m-tow-column__in-two-column .m-column {
+            width: 50%;
+        }
+
+        @media (max-width: 800px) {
+            .m-tow-column__in-two-column {
+                flex-direction: column;
+                row-gap: 20px !important;
+            }
+
+            .m-tow-column__in-two-column .m-column {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .m-tow-column__in-two-column {
+                flex-direction: row;
+            }
+
+            .m-tow-column__in-two-column .m-column {
+                width: 50%;
+            }
+        }
+
+        @media (max-width: 450px) {
+            .m-tow-column__in-two-column {
+                flex-direction: column;
+            }
+
+            .m-tow-column__in-two-column .m-column {
+                width: 100%;
+            }
+        }
+    </style>
+
+    <a style="display: none;"
+        class="m-button m-button_toolbar m-button_orange m-border__solid-1px-white js-form-position-anchor" href="#FORM"
+        data-position-anchor="тулбар кнопка Заказать продвижение">Заказать продвижение</a>
+
+    <div class="m-wrapper">
+        <!-- first block -->
+        <section class="m-first-screen-unit m-section">
+            <h1 class="m-main-title m-first-screen-unit__title">
+                Реклама в Яндекс ПромоСтраницах
+            </h1>
+            <div class="m-first-screen-unit__text">
+                Продвинем ваш бизнес в ПромоСтраницах под ключ: напишем статьи про ваш
+                продукт, запустим и настроим рекламную кампанию, приведем “теплого”
+                посетителя напрямую в ваш интернет-магазин или на сайт на BLIZKO
+            </div>
+            <div class="m-first-screen-unit__fiche m-first-screen-unit__fiche_1">
+                Статья покажется аудитории с реальным интересом к продукту
+            </div>
+            <div class="m-first-screen-unit__fiche m-first-screen-unit__fiche_2">
+                Оплата только за пользователей, дочитавших статью до конца
+            </div>
+            <div class="m-first-screen-unit__button">
+                <a class="m-button m-first-screen-unit__button-link m-mobile__width_100 m-button_gr-blue"
+                    href="#FORM">Рассчитать медиаплан</a>
+                <div class="m-first-screen-unit__button-hint">
+                    <div class="m-first-screen-unit__button-hint-text">
+                        Это бесплатно и ни к чему не обязывает
+                    </div>
+                    <svg class="m-first-screen-unit__button-hint-arrow" width="37" height="17" viewBox="0 0 37 17"
+                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M4.37025 13.1253L4.4559 12.6327L4.4559 12.6327L4.37025 13.1253ZM0.9987 12.1802C0.772875 12.3391 0.718644 12.651 0.87757 12.8769L3.46743 16.5569C3.62636 16.7827 3.93826 16.8369 4.16409 16.678C4.38991 16.5191 4.44414 16.2072 4.28522 15.9814L1.98312 12.7102L5.25425 10.4081C5.48008 10.2492 5.53431 9.93729 5.37538 9.71147C5.21646 9.48564 4.90455 9.43141 4.67873 9.59034L0.9987 12.1802ZM4.4559 12.6327L1.37211 12.0965L1.20081 13.0817L4.2846 13.6179L4.4559 12.6327ZM35.6604 0.69072C28.2417 10.1004 16.2613 14.6853 4.4559 12.6327L4.2846 13.6179C16.4519 15.7335 28.7996 11.008 36.4457 1.30985L35.6604 0.69072Z"
+                            fill="black"></path>
+                    </svg>
+                </div>
+            </div>
+            <div class="m-first-screen-unit__img"></div>
+        </section>
+
+        <!-- promo its -->
+        <section class="m-section m-section_tow-column">
+            <div>
+                <div class="js-sticky">
+                    <h2 class="m-page-title m-mb_10">Что такое</h2>
+                    <svg class="m-mb_40 m-mb_15-700px m-w-100p_480px" width="329" height="42" viewBox="0 0 329 42"
+                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M54.8997 34.8056V6.41667H73.6554V34.8056H68.7711V10.3056H59.784V34.8056H54.8997Z"
+                            fill="black" />
+                        <path
+                            d="M119.959 14.3889V34.8056H124.257V19.6389L128.555 34.8056H132.658L137.737 19.6389V34.8056H142.426V14.3889H135.393L131.095 28L127.187 14.3889H119.959Z"
+                            fill="black" />
+                        <path
+                            d="M184.425 8.16667V11.8611C184.425 11.8611 180.501 9.85138 177.978 10.1111C172.312 10.6944 171.797 15.5119 171.531 20.2222C171.238 25.3849 172.312 31.1791 178.173 31.6944C180.745 31.9206 184.425 29.5556 184.425 29.5556V33.6389C184.425 33.6389 180.239 35.7162 177.392 35.5833C170.303 35.2526 166.842 29.1667 166.646 21C166.451 12.8333 170.535 6.32145 177.782 6.22222C181.494 6.1714 184.425 8.16667 184.425 8.16667Z"
+                            fill="black" />
+                        <path d="M201.031 14.3889H184.816V18.2778H190.286V35H195.366V18.2778H201.031V14.3889Z"
+                            fill="black" />
+                        <path
+                            d="M244.599 35V14.5833H249.484V22.5556H256.126V14.5833H261.011V35H256.126V26.6389H249.484V35H244.599Z"
+                            fill="black" />
+                        <path
+                            d="M265.113 35V14.5833H269.998V27.0278L277.422 14.5833H281.72V35H277.031V22.3611L269.607 35H265.113Z"
+                            fill="black" />
+                        <path
+                            d="M290.707 14.5833H285.823V35H299.694V39.6667H303.992V31.3056H301.843V14.5833H297.154V31.3056H290.707V14.5833Z"
+                            fill="black" />
+                        <path d="M329 14.5833H324.116V35H329V14.5833Z" fill="black" />
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M77.9536 40.8333V14.3889H82.4471V16.9167C82.4471 16.9167 85.1794 13.7257 88.3083 13.8056C95.9278 14 95.9278 23.5277 95.9278 24.5C95.9278 29.9444 93.5138 35.4974 88.3083 35.3889C85.7829 35.3362 82.4471 32.6667 82.4471 32.6667V40.8333H77.9536ZM86.7453 17.6944C83.4993 17.6944 82.5222 21.6605 82.6425 24.8889C82.7555 27.9214 83.6963 31.5 86.7453 31.5C89.7943 31.5 90.7351 27.9214 90.8481 24.8889C90.9684 21.6605 89.9913 17.6944 86.7453 17.6944Z"
+                            fill="black" />
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M204.157 41.2222V14.7778H208.651V17.3056C208.651 17.3056 211.383 14.1146 214.512 14.1944C222.132 14.3889 222.132 23.9166 222.132 24.8889C222.132 30.3333 219.718 35.8863 214.512 35.7778C211.987 35.7251 208.651 33.0556 208.651 33.0556V41.2222H204.157ZM212.949 18.0833C209.703 18.0833 208.726 22.0494 208.846 25.2778C208.959 28.3103 209.9 31.8889 212.949 31.8889C215.998 31.8889 216.939 28.3103 217.052 25.2778C217.172 22.0494 216.195 18.0833 212.949 18.0833Z"
+                            fill="black" />
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M107.455 13.8056C101.867 13.8641 98.3192 19.3289 98.4676 24.8889C98.6114 30.2736 102.043 35.3316 107.455 35.3889C112.916 35.4467 116.492 30.3231 116.637 24.8889C116.787 19.2809 113.091 13.7465 107.455 13.8056ZM103.547 24.8889C103.431 21.6972 104.246 17.7605 107.455 17.6944C110.7 17.6276 111.678 21.6605 111.558 24.8889C111.445 27.9214 110.503 31.5655 107.455 31.5C104.446 31.4354 103.656 27.8823 103.547 24.8889Z"
+                            fill="black" />
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M225.648 20.0278V16.1389C225.648 16.1389 229.946 14.1944 232.682 14.1944C240.754 14.1944 240.696 19.2756 240.692 19.6255C240.692 19.6313 240.692 19.6357 240.692 19.6389V35H236.003L235.808 33.4444C235.808 33.4444 232.723 35.5501 230.533 35.3889C227.089 35.1356 224.568 33.6389 224.281 29.1667C224.007 24.9061 227.602 22.5556 232.877 22.3611C234.021 22.319 235.808 22.3611 235.808 22.3611V19.8333C235.808 18.2778 233.854 17.8889 232.096 17.8889C229.442 17.8889 225.648 20.0278 225.648 20.0278ZM235.808 30.3333V25.8611H232.486C230.757 25.8611 229.217 27.057 229.165 28.7778C229.114 30.4424 230.452 31.5776 232.096 31.8889C233.641 32.1815 235.808 30.3333 235.808 30.3333Z"
+                            fill="black" />
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M306.728 14.5833V35H315.519C319.405 35 322.411 31.6727 322.357 27.8056C322.305 23.9932 319.35 20.8056 315.519 20.8056H311.612V14.5833H306.728ZM314.933 24.6944H311.612V31.3056H314.933C316.543 31.3056 317.278 29.75 317.278 28C317.278 26.4346 316.415 24.6944 314.933 24.6944Z"
+                            fill="black" />
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M154.734 13.8056C149.146 13.8641 145.599 19.3289 145.747 24.8889C145.891 30.2736 149.322 35.3316 154.734 35.3889C160.196 35.4467 163.771 30.3231 163.917 24.8889C164.067 19.2809 160.371 13.7465 154.734 13.8056ZM150.827 24.8889C150.711 21.6972 151.526 17.7605 154.734 17.6944C157.98 17.6276 158.958 21.6605 158.837 24.8889C158.724 27.9214 157.783 31.5655 154.734 31.5C151.726 31.4354 150.936 27.8823 150.827 24.8889Z"
+                            fill="black" />
+                        <path
+                            d="M27.7428 32.2778V9.52778H20.9048C19.1464 9.52778 13.0899 10.8889 13.2853 17.1111C13.4317 21.7755 17.7788 24.6944 17.7788 24.6944L12.6992 32.2778H16.9973L22.4678 23.9167C22.4678 23.9167 16.802 21.3928 16.802 16.5278C16.802 12.0556 23.8354 12.4444 23.8354 12.4444V32.2778H27.7428Z"
+                            fill="black" />
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M21.1002 42C32.7534 42 42.2003 32.598 42.2003 21C42.2003 9.40202 32.7534 0 21.1002 0C9.44686 0 0 9.40202 0 21C0 32.598 9.44686 42 21.1002 42ZM21.2955 38.8889C31.3303 38.8889 39.4651 30.8798 39.4651 21C39.4651 11.1202 31.3303 3.11111 21.2955 3.11111C11.2607 3.11111 3.12595 11.1202 3.12595 21C3.12595 30.8798 11.2607 38.8889 21.2955 38.8889Z"
+                            fill="black" />
+                    </svg>
+                    <ul class="m-point-list m-why-megatrafic__list">
+                        <li class="m-point-list__li m-mb_30">
+                            ПромоСтраница - это рекламная статья с бесшовным переходом на сайт
+                            компании-рекламодателя, который происходит после прочтения текста
+                        </li>
+                        <li class="m-point-list__li m-mb_30">
+                            Инструмент приводит новых заинтересованных пользователей
+                        </li>
+                        <li class="m-point-list__li">
+                            Работает на всю «воронку продаж»: от знакомства до заказов
+                        </li>
+                    </ul>
+                    <!--<img class="m-max-w_100p m-img__center-60vw_700px m-mb_m15" src="https://st49.stblizko.ru/images/useful_links/000/103/339_original.png?1690441618" alt="">-->
+                </div>
+            </div>
+
+            <div>
+                <div class="m-bg_gray-1 m-scale-on-hover_105 m-p_20 m-p_14-700px m-pb_30 m-radius_10 m-mb_20">
+                    <div class="m-p_big m-p_orange m-mb_20"><b>Большой охват</b></div>
+                    <div class="m-tow-column__in-two-column m-gap_30">
+                        <div class="m-column">
+                            <p class="m-p_big m-mb_20"><b>96 млн</b></p>
+                            <p class="m-mb_0-700px">месячная аудитория <br>рекламной сети</p>
+                        </div>
+                        <div class="m-column">
+                            <p class="m-p_big m-mb_20"><b>Свыше 50 000</b></p>
+                            <p class="m-mb_0-700px">площадок для показа ПромоСтраницы</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="m-bg_gray-1 m-scale-on-hover_105 m-p_20 m-p_14-700px m-pb_30 m-radius_10 m-mb_20">
+                    <div class="m-p_big m-p_orange m-mb_20">
+                        <b>Вовлеченность аудитории</b>
+                    </div>
+                    <div class="m-tow-column__in-two-column m-gap_30">
+                        <div class="m-column">
+                            <p class="m-p_big m-mb_20"><b>До 50%</b></p>
+                            <p class="m-mb_0-700px">
+                                пользователей переходят на сайт по ссылкам в статье
+                            </p>
+                        </div>
+                        <div class="m-column">
+                            <p class="m-p_big m-mb_20"><b>Более 2 мин</b></p>
+                            <p class="m-mb_0-700px">среднее время дочитывание ПромоСтраницы</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="m-bg_gray-1 m-scale-on-hover_105 m-p_20 m-p_14-700px m-pb_30 m-radius_10 m-mb_20">
+                    <div class="m-p_big m-p_orange m-mb_20">
+                        <b>Нативность рекламного текста</b>
+                    </div>
+                    <p class="m-mb_0-700px">
+                        Пользователи не любят назойливую рекламу, стараются как можно скорее
+                        закрыть ее. Формат ПромоСтраниц далек от назойливости, поэтому
+                        вызывает у читателей доверие
+                    </p>
+                </div>
+                <div class="m-bg_gray-1 m-scale-on-hover_105 m-p_20 m-p_14-700px m-pb_30 m-radius_10">
+                    <div class="m-p_big m-p_orange m-mb_20"><b>Турбо-страницы</b></div>
+                    <p class="m-mb_0-700px">
+                        ПромоСтраницы открываются даже при медленном интернете. Загрузка
+                        происходит в 10 раз быстрее по сравнению с обычными страницами
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- effective for -->
+        <style>
+            .m-section_tow-identical-column {
+                display: flex;
+            }
+
+            .m-section_tow-identical-column .m-column {
+                width: 50%;
+            }
+
+            @media (max-width: 700px) {
+                .m-section_tow-identical-column {
+                    flex-direction: column;
+                    row-gap: 20px;
+                }
+
+                .m-section_tow-identical-column .m-column {
+                    width: 100%;
+                }
+            }
+
+            .m-effective-for__cards {
+                position: relative;
+                margin-top: 45px;
+            }
+
+            .m-effective-for__card {
+                position: relative;
+                padding: 20px 20px 30px 70px;
+                width: 60%;
+                box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.25);
+                cursor: default;
+                transition: all 0.3s ease;
+                transform: rotate(-5deg);
+            }
+
+            .m-effective-for__card:hover {
+                z-index: 2;
+                transform: scale(1.05) rotate(0deg);
+            }
+
+            .m-effective-for__card::before {
+                position: absolute;
+                content: "";
+                background: url(https://st31.stblizko.ru/images/useful_links/000/104/297_original.png?1696851960) center / cover;
+                width: 30px;
+                height: 30px;
+                left: 20px;
+                top: 20px;
+            }
+
+            .m-effective-for__card_1 {
+                position: relative;
+                left: 2%;
+            }
+
+            .m-effective-for__card_2 {
+                position: absolute;
+                top: 50%;
+                left: 35%;
+            }
+
+            @media (max-width: 1350px) {
+                .m-effective-for__card {
+                    width: 70%;
+                }
+
+                .m-effective-for__card_2 {
+                    top: 40%;
+                    left: 30%;
+                }
+            }
+
+            @media (max-width: 1100px) {
+                .m-effective-for__card_2 {
+                    top: 30%;
+                    left: 20%;
+                }
+            }
+
+            @media (max-width: 900px) {
+                .m-effective-for__card {
+                    width: 80%;
+                }
+
+                .m-effective-for__card_2 {
+                    top: 20%;
+                    left: 15%;
+                }
+            }
+
+            @media (max-width: 800px) {
+                .m-effective-for__card {
+                    width: 90%;
+                }
+
+                .m-effective-for__card_2 {
+                    top: 30%;
+                    left: 10%;
+                }
+            }
+
+            @media (max-width: 700px) {
+                .m-effective-for__cards {
+                    margin-top: 35px;
+                    margin-bottom: 45px;
+                }
+
+                .m-effective-for__card {
+                    padding: 15px 15px 20px 50px;
+                }
+
+                .m-effective-for__card::before {
+                    width: 20px;
+                    height: 20px;
+                    left: 15px;
+                }
+
+                .m-effective-for__card {
+                    width: 60%;
+                }
+
+                .m-effective-for__card_2 {
+                    top: 40%;
+                    left: 35%;
+                }
+            }
+
+            @media (max-width: 500px) {
+                .m-effective-for__cards {
+                    margin-top: 35px;
+                    margin-bottom: 45px;
+                }
+
+                .m-effective-for__card {
+                    width: 70%;
+                }
+
+                .m-effective-for__card_2 {
+                    top: 40%;
+                    left: 29%;
+                }
+            }
+
+            @media (max-width: 450px) {
+                .m-effective-for__cards {
+                    margin-top: 25px;
+                    margin-bottom: 55px;
+                }
+
+                .m-effective-for__card {
+                    width: 85%;
+                }
+
+                .m-effective-for__card_2 {
+                    top: 30%;
+                    left: 10%;
+                }
+            }
+        </style>
+        <section class="m-section m-section_tow-identical-column m-gap_30 m-effective-for">
+            <div class="m-column">
+                <h2 class="m-page-title m-mb_20 m-mb_15-700px">
+                    Для каких рынков услуга будет особо эффективна
+                </h2>
+                <div class="m-effective-for__cards">
+                    <div
+                        class="m-effective-for__card m-effective-for__card_1 m-bg_gray-1 m-radius_10 m-mb_20 m-bg__orange_05">
+                        <p class="m-p_big">
+                            Подогреет интерес пользователя и подведет его к покупке
+                        </p>
+                    </div>
+                    <div class="m-effective-for__card m-effective-for__card_2 m-bg_gray-1 m-radius_10 m-bg__orange_05">
+                        <p class="m-p_big">
+                            Выделит особенности и раскроет уникальное преимущество продукта
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="m-column">
+                <ul class="m-point-list">
+                    <li class="m-point-list__li m-mb_30">
+                        Строительные материалы и электроинструмент;
+                    </li>
+                    <li class="m-point-list__li m-mb_30">Электроника и бытовая техника;</li>
+                    <li class="m-point-list__li m-mb_30">
+                        Отделочные материалы для дома (кафель, обои, напольные покрытия);
+                    </li>
+                    <li class="m-point-list__li m-mb_30">
+                        Мягкая и корпусная мебель для дома и дачи;
+                    </li>
+                    <li class="m-point-list__li m-mb_30">
+                        Товары для дома (текстиль, шторы, постельное белье);
+                    </li>
+                    <li class="m-point-list__li m-mb_30">Товары для отдыха;</li>
+                    <li class="m-point-list__li">
+                        Автотовары (диски, шины, коврики и пр).
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- m-composition-service -->
+        <style>
+            .m-radius_30 {
+                border-radius: 30px;
+            }
+
+            .m-composition-service__box {
+                display: grid;
+                gap: 40px;
+                margin-bottom: 40px;
+                cursor: default;
+            }
+
+            .m-composition-service__box_right-text {
+                grid-template-columns: calc(30% - 20px) calc(70% - 20px);
+                grid-template-areas: "img text";
+            }
+
+            .m-composition-service__box_left-text {
+                grid-template-columns: calc(70% - 20px) calc(30% - 20px);
+                grid-template-areas: "text img";
+            }
+
+            .m-composition-service__img {
+                grid-area: img;
+                width: 90%;
+            }
+
+            .m-composition-service__box_left-text .m-composition-service__img {
+                margin-left: 10%;
+            }
+
+            .m-composition-service__img img {
+                width: 100%;
+            }
+
+            .m-composition-service__card {
+                background: #f3f4f5;
+                grid-area: text;
+                padding: 50px 70px;
+                border-radius: 30px;
+                transition: all 0.3s ease;
+            }
+
+            .m-composition-service__card:hover {
+                transform: scale(1.05);
+            }
+
+            .m-composition-service__two-columns {
+                display: flex;
+            }
+
+            .m-composition-service__two-columns .m-column {
+                width: 50%;
+            }
+
+            @media (max-width: 1000px) {
+                .m-composition-service__img {
+                    width: 100%;
+                }
+
+                .m-composition-service__box_left-text .m-composition-service__img {
+                    margin-left: 0;
+                }
+            }
+
+            @media (max-width: 900px) {
+                .m-composition-service__card {
+                    padding: 40px 50px;
+                }
+            }
+
+            @media (max-width: 800px) {
+                .m-composition-service__two-columns {
+                    flex-direction: column;
+                }
+
+                .m-composition-service__two-columns .m-column {
+                    width: 100%;
+                }
+            }
+
+            @media (max-width: 700px) {
+                .m-composition-service__two-columns {
+                    flex-direction: column;
+                    row-gap: 20px;
+                }
+
+                .m-composition-service__box {
+                    position: relative;
+                    background: #f3f4f5;
+                    border-radius: 30px;
+                    transition: all 0.3s ease;
+                    padding: 20px 30px;
+                    display: grid;
+                    gap: 20px;
+                    margin-bottom: 30px;
+                    grid-template-columns: 1fr;
+                    grid-template-areas:
+                        "img"
+                        "text";
+                }
+
+                .m-composition-service__box:hover {
+                    transform: scale(1.05);
+                }
+
+                .m-composition-service__num {
+                    position: absolute;
+                    top: 20px;
+                    left: 20px;
+                }
+
+                .m-composition-service__img {
+                    width: 100%;
+                    max-width: 250px;
+                }
+
+                .m-composition-service__card {
+                    padding: 0;
+                }
+
+                .m-composition-service__card:hover {
+                    transform: none;
+                }
+            }
+
+            @media (max-width: 500px) {
+                .m-composition-service__box {
+                    padding: 10px 10px 15px;
+                }
+            }
+        </style>
+
+        <section class="m-section m-composition-service">
+            <h2 class="m-page-title m-mb_20 m-mb_15-700px">Состав услуги</h2>
+            <div class="m-composition-service__box m-composition-service__box_right-text">
+                <div class="m-composition-service__img">
+                    <img class="js-sticky" src="https://stblizko.ru/assets/cms_assets/m_promo_page_img_plan.svg"
+                        alt="план" />
+                </div>
+                <div class="m-composition-service__card">
+                    <div class="m-composition-service__num m-num-square m-container_bg-orange-05 m-mb_20">
+                        01
+                    </div>
+                    <div class="m-p_big m-mb_20"><b>Подготовка медиаплана</b></div>
+                    <div class="m-mb_20">
+                        Подготовим медиаплан, который будет включать в себя:
+                    </div>
+                    <ul class="m-point-list">
+                        <li class="m-point-list__li m-mb_20">
+                            Стоимость посетителя или перехода
+                        </li>
+                        <li class="m-point-list__li m-mb_20">
+                            Количество планируемых посетителей или переходов
+                        </li>
+                        <li class="m-point-list__li m-mb_20">Срок рекламной кампании</li>
+                        <li class="m-point-list__li">
+                            Предполагаемые темы публикаций и примеры
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="m-composition-service__box m-composition-service__box_left-text">
+                <div class="m-composition-service__img">
+                    <img class="js-sticky" src="https://stblizko.ru/assets/cms_assets/m_promo_page_img_content.svg"
+                        alt="план" />
+                </div>
+                <div class="m-composition-service__card">
+                    <div class="m-composition-service__num m-num-square m-container_bg-orange-05 m-mb_20">
+                        02
+                    </div>
+                    <div class="m-p_big m-mb_20"><b>Подготовка контента</b></div>
+                    <ul class="m-point-list m-mb_20">
+                        <li class="m-point-list__li m-mb_20">
+                            Рекламные публикации для линейки товаров
+                        </li>
+                        <li class="m-point-list__li m-mb_20">
+                            Настройка переходов со статьи на ваш интернет-магазин или сайт на
+                            BLIZKO
+                        </li>
+                        <li class="m-point-list__li m-mb_20">
+                            Набор из 3 обложек и заголовков для них
+                        </li>
+                        <li class="m-point-list__li">
+                            Один круг правок готовых текстов перед запуском по запросу клиента
+                        </li>
+                    </ul>
+                    <p class="m-p_litle">
+                        <i>*Рекламная публикация передается Заказчику и может быть в
+                            дальнейшем им размещена на любых ресурсах. <br />
+                            Объем текста: до 4000 знаков. <br />
+                            Кол-во ссылок на товары: до 5.</i>
+                    </p>
+                </div>
+            </div>
+            <div class="m-composition-service__box m-composition-service__box_right-text">
+                <div class="m-composition-service__img">
+                    <img class="js-sticky" src="https://stblizko.ru/assets/cms_assets/m_promo_page_img_start.svg"
+                        alt="план" />
+                </div>
+                <div class="m-composition-service__card">
+                    <div class="m-composition-service__num m-num-square m-container_bg-orange-05 m-mb_20">
+                        03
+                    </div>
+                    <div class="m-p_big m-mb_20">
+                        <b>Запуск и ведение рекламной кампании</b>
+                    </div>
+                    <div class="m-mb_20">
+                        После запуска менеджер ПромоСтраниц предоставит отчет, который будет
+                        содержать информацию о:
+                    </div>
+                    <ul class="m-point-list m-mb_20">
+                        <li class="m-point-list__li m-mb_20">посетителях</li>
+                        <li class="m-point-list__li m-mb_20">охвате</li>
+                        <li class="m-point-list__li">
+                            разбивке по кол-ву посетителей на каждый товар
+                        </li>
+                    </ul>
+                    <div class="m-mb_20">
+                        В течение запуска рекламной кампании регулярно будут вноситься
+                        корректировки
+                    </div>
+                </div>
+            </div>
+            <div class="m-composition-service__two-columns m-gap_30">
+                <div
+                    class="m-column m-bg_gray-1 m-scale-on-hover_105 m-p_20 m-p_14-700px m-attention-sign-block m-radius_30">
+                    <img class="m-attention-sign-block_img"
+                        src="https://stblizko.ru/assets/cms_assets/m_attention_sign.svg" alt="Знак ВНИМАНИЕ" />
+                    <p class="m-p_big">
+                        <b>Берем всю ответственность и отчетность за маркировку рекламы на
+                            себя</b>
+                    </p>
+                </div>
+                <div class="m-column m-bg_gray-1 m-scale-on-hover_105 m-p_20 m-p_14-700px m-radius_30">
+                    <p class="m-p_big m-mb_20"><b>Пакет “ПромоСтатья”</b></p>
+                    <div class="m-flex m-flex-wrap m-flex_jc-space-between m-flex_ai-center">
+                        <p class="m-p_big m-p_orange">
+                            <b>от 96&nbsp;000&nbsp;руб.&nbsp;</b>
+                        </p>
+                        <a class="m-button m-card-price__button m-button_page m-button_gr-blue m-button__pulse m-button__pulse_blue js-form-position-anchor"
+                            href="#FORM" data-position-anchor="кнопка Заказать медиаплан_Пакет “ПромоСтатья”">Заказать
+                            медиаплан</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="m-section m-section_tow-column">
+            <div>
+                <div class="js-sticky">
+                    <h2 class="m-page-title m-mb_20 m-mb_15-700px">Почему мы?</h2>
+                </div>
+            </div>
+            <div>
+                <div class="m-tow-column__in-two-column-in-two-column">
+                    <div class="m-bg_gray-1 m-scale-on-hover_105 m-p_20 m-p_14-700px m-pb_30 m-radius_10 m-mb_20">
+                        <p class="m-p_big m-mb_20"><b>Погрузимся в ваш бизнес </b></p>
+                        <p>
+                            Напишем ПромоСтатью
+                            <b class="m-p_orange">с учетом особенностей</b> вашего продукта.
+                        </p>
+                    </div>
+                    <div class="m-bg_gray-1 m-scale-on-hover_105 m-p_20 m-p_14-700px m-pb_30 m-radius_10 m-mb_20">
+                        <p class="m-p_big m-mb_20"><b>Эксперты по цене депозита</b></p>
+                        <p>
+                            Вы получаете готовую рекламную кампанию от профессионалов
+                            <b class="m-p_orange">дешевле</b> депозита кабинета ПромоСтраниц
+                        </p>
+                    </div>
+                </div>
+                <div class="m-bg_gray-1 m-scale-on-hover_105 m-p_20 m-p_14-700px m-pb_30 m-radius_10">
+                    <p class="m-p_big m-mb_20"><b>17 лет на рынке маркетинга </b></p>
+                    <p>
+                        <b class="m-p_orange">BLIZKO крупный федеральный портал</b>,
+                        помогающий с 2006 года продавать клиентам больше. Большое количество
+                        специалистов в штате позволяет нам делать быстрые и качественные
+                        результаты
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <style>
+            .m-clients-results__cases-container {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            .m-clients-results__case {
+                min-width: calc((100% - 40px) / 3);
+                max-width: calc((100% - 40px) / 3);
+
+                display: flex;
+                flex-direction: column;
+                padding: 20px;
+                border-radius: 20px;
+                position: relative;
+            }
+
+            .m-clients-results__case-title {
+                font-weight: 700;
+                font-size: 24px;
+                line-height: 1.1;
+                margin-bottom: 30px;
+            }
+
+            .m-clients-results__case-adds {
+                margin-bottom: 20px;
+            }
+
+            .m-clients-results__case-result {
+                margin-bottom: 20px;
+            }
+
+            .m-clients-results__case-result b {
+                font-weight: 600;
+            }
+
+            .m-clients-results__case-link {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+            }
+
+            .m-clients-results__case-info {
+                text-align: right;
+                font-size: 16px;
+                font-weight: 400;
+            }
+
+            @media (max-width:950px) {
+                .m-clients-results__case {
+                    min-width: calc((100% - 20px) / 2);
+                    max-width: calc((100% - 20px) / 2);
+                }
+            }
+
+            @media (max-width:550px) {
+                .m-clients-results__case {
+                    min-width: 100%;
+                    max-width: 100%;
+                }
+            }
+        </style>
+
+        <section class="m-section m-clients-results" style="position: relative; padding-bottom: 20px;">
+            <div class="m-section_tow-column">
+                <h2 class="m-page-title m-mb_20 m-mb_15-700px">
+                    Результаты наших клиентов
+                </h2>
+            </div>
+            <div class="m-clients-results__cases-container m-mb_20">
+                <div class="m-clients-results__case m-bg_gray-1 m-scale-on-hover_105">
+                    <div class="m-clients-results__case-title">Ситилинк</div>
+                    <div class="m-clients-results__case-adds">Рекламируемый товар: ноутбуки, смартфоны, холодильники,
+                        морозильные камеры.</div>
+                    <div class="m-clients-results__case-result"><b>Результат:</b> 1695 посетителей на карточку товара
+                        клиента</div>
+                    <div class="m-open-space"></div>
+                    <div class="m-clients-results__case-info">Подробнее</div>
+                    <a class="m-clients-results__case-link js-page-mark"
+                        href="https://{region:host_name}/sellers/advertising_yandex_example_citylink?area=page_content"
+                        target="_blank"></a>
+                </div>
+                <div class="m-clients-results__case m-bg_gray-1 m-scale-on-hover_105">
+                    <div class="m-clients-results__case-title">Дом диванов (Красноярск)</div>
+                    <div class="m-clients-results__case-adds">Рекламируемый товар: Диваны.</div>
+                    <div class="m-clients-results__case-result"><b>Результат:</b> 605 посетителей на карточку товара
+                        клиента</div>
+                    <div class="m-open-space"></div>
+                    <div class="m-clients-results__case-info">Подробнее</div>
+                    <a class="m-clients-results__case-link js-page-mark"
+                        href="https://{region:host_name}/sellers/advertising_yandex_example_domdivanov?area=page_content"
+                        target="_blank"></a>
+                </div>
+                <div class="m-clients-results__case m-bg_gray-1 m-scale-on-hover_105">
+                    <div class="m-clients-results__case-title">GlobalDrive</div>
+                    <div class="m-clients-results__case-adds">Рекламируемый товар: питбайки и доп.оборудование, лодочные
+                        моторы.</div>
+                    <div class="m-clients-results__case-result"><b>Результат:</b> 1004 посетителей на карточку товара
+                        клиента</div>
+                    <div class="m-open-space"></div>
+                    <div class="m-clients-results__case-info">Подробнее</div>
+                    <a class="m-clients-results__case-link js-page-mark"
+                        href="https://{region:host_name}/sellers/advertising_yandex_example_GlobalDrive?area=page_content"
+                        target="_blank"></a>
+                </div>
+                <div class="m-clients-results__case m-bg_gray-1 m-scale-on-hover_105">
+                    <div class="m-clients-results__case-title">Твой дом</div>
+                    <div class="m-clients-results__case-adds">Рекламируемый товар: шторы/занавески, кафельная плитка.
+                    </div>
+                    <div class="m-clients-results__case-result"><b>Результат:</b> 566 посетителей на карточку товара
+                        клиента</div>
+                    <div class="m-open-space"></div>
+                    <div class="m-clients-results__case-info">Подробнее</div>
+                    <a class="m-clients-results__case-link js-page-mark"
+                        href="https://{region:host_name}/sellers/advertising_yandex_example_tvoidom?area=page_content"
+                        target="_blank"></a>
+                </div>
+                <div class="m-clients-results__case m-bg_gray-1 m-scale-on-hover_105">
+                    <div class="m-clients-results__case-title">Зигзаг</div>
+                    <div class="m-clients-results__case-adds">Рекламируемый товар: автомобильные Eva-коврики.</div>
+                    <div class="m-clients-results__case-result"><b>Результат:</b> 307 посетителей на карточку товара
+                        клиента</div>
+                    <div class="m-open-space"></div>
+                    <div class="m-clients-results__case-info">Подробнее</div>
+                    <a class="m-clients-results__case-link js-page-mark"
+                        href="https://{region:host_name}/sellers/advertising_yandex_example_zigzag?area=page_content"
+                        target="_blank"></a>
+                </div>
+                <div class="m-clients-results__case m-bg_gray-1 m-scale-on-hover_105">
+                    <div class="m-clients-results__case-title">Лига инструмента</div>
+                    <div class="m-clients-results__case-adds">Рекламируемый товар: перфораторы, бензопилы, садовая
+                        техника: триммеры, измельчители, воздуходувки.</div>
+                    <div class="m-clients-results__case-result"><b>Результат:</b> 783 посетителей на карточку товара
+                        клиента</div>
+                    <div class="m-open-space"></div>
+                    <div class="m-clients-results__case-info">Подробнее</div>
+                    <a class="m-clients-results__case-link js-page-mark"
+                        href="https://{region:host_name}/sellers/advertising_yandex_example_ligainstrumentov?area=page_content"
+                        target="_blank"></a>
+                </div>
+            </div>
+            <div class="m-clients-results__cases-container js-open-block-1 m-transition_03 m-o_hidden m-mh_0 m-mb_20">
+                <div class="m-clients-results__case m-bg_gray-1 m-scale-on-hover_105">
+                    <div class="m-clients-results__case-title">МастерИнструмент (Первоуральск)</div>
+                    <div class="m-clients-results__case-adds">Рекламируемый товар: бензиновые триммеры, насадки для
+                        бензипилы.</div>
+                    <div class="m-clients-results__case-result"><b>Результат:</b> 3571 посетитель на карточку товара
+                        клиента</div>
+                    <div class="m-open-space"></div>
+                    <div class="m-clients-results__case-info">Подробнее</div>
+                    <a class="m-clients-results__case-link js-page-mark"
+                        href="https://{region:host_name}/sellers/advertising_yandex_example_MasterInstrument?area=page_content"
+                        target="_blank"></a>
+                </div>
+                <div class="m-clients-results__case m-bg_gray-1 m-scale-on-hover_105">
+                    <div class="m-clients-results__case-title">Техпорт Москва</div>
+                    <div class="m-clients-results__case-adds">Рекламируемый товар: бытовые морозильные камеры, погружные
+                        насосы, вафельницы, кухонные вытяжки.</div>
+                    <div class="m-clients-results__case-result"><b>Результат:</b> 3097 посетителей на карточку товара
+                        клиента</div>
+                    <div class="m-open-space"></div>
+                    <div class="m-clients-results__case-info">Подробнее</div>
+                    <a class="m-clients-results__case-link js-page-mark"
+                        href="https://{region:host_name}/sellers/advertising_yandex_example_tehnoparkmoscow?area=page_content"
+                        target="_blank"></a>
+                </div>
+                <div class="m-clients-results__case m-bg_gray-1 m-scale-on-hover_105">
+                    <div class="m-clients-results__case-title">Группы Компаний «Трек Техно»</div>
+                    <div class="m-clients-results__case-adds">Рекламируемый товар: триммеры, перфораторы, мойки высокого
+                        давления, насадки для мотоблока.</div>
+                    <div class="m-clients-results__case-result"><b>Результат:</b> 1786 посетителей на карточку товара
+                        клиента</div>
+                    <div class="m-open-space"></div>
+                    <div class="m-clients-results__case-info">Подробнее</div>
+                    <a class="m-clients-results__case-link js-page-mark"
+                        href="https://{region:host_name}/sellers/advertising_yandex_example_trecktehno?area=page_content"
+                        target="_blank"></a>
+                </div>
+                <div class="m-clients-results__case m-bg_gray-1 m-scale-on-hover_105">
+                    <div class="m-clients-results__case-title">«Колеса мира»</div>
+                    <div class="m-clients-results__case-adds">Рекламируемый товар: зимние шины.</div>
+                    <div class="m-clients-results__case-result"><b>Результат:</b> 875 посетителей на карточку товара
+                        клиента</div>
+                    <div class="m-open-space"></div>
+                    <div class="m-clients-results__case-info">Подробнее</div>
+                    <a class="m-clients-results__case-link js-page-mark"
+                        href="https://{region:host_name}/sellers/advertising_yandex_example_kolesamira?area=page_content"
+                        target="_blank"></a>
+                </div>
+                <div class="m-clients-results__case m-bg_gray-1 m-scale-on-hover_105">
+                    <div class="m-clients-results__case-title">«Мир паркета»</div>
+                    <div class="m-clients-results__case-adds">Рекламируемый товар: кварцвинил.</div>
+                    <div class="m-clients-results__case-result"><b>Результат:</b> 250 посетителей на карточку товара
+                        клиента</div>
+                    <div class="m-open-space"></div>
+                    <div class="m-clients-results__case-info">Подробнее</div>
+                    <a class="m-clients-results__case-link js-page-mark"
+                        href="https://{region:host_name}/sellers/advertising_yandex_example_mirparketa?area=page_content"
+                        target="_blank"></a>
+                </div>
+            </div>
+            <a class="js-uncover-block m-client-results__button m-link" data-open-block=".js-open-block-1"
+                style="position: absolute; bottom: 0; right: 0">Еще примеры</a>
+        </section>
+
+        <!--Остались вопросы?-->
+        <section class="m-section m-contact-form-block">
+            <div class="m-contact-form-block__left-col">
+                <h2 class="m-contact-form-block__title m-page-title m-mb_20 m-mb_15-700px">
+                    Давайте масштабируем ваш проект
+                </h2>
+
+                <div class="m-contact-form-block__list">
+                    <div class="m-mb_20">Свяжемся с Вами и:</div>
+
+                    <ul class="m-tick-list m-mb_20">
+                        <li class="m-list-li m-mb_20">
+                            <div class="m-tick-list__div"></div>
+
+                            <div class="m-list-li__text">Ответим на все оставшиеся вопросы</div>
+                        </li>
+                        <li class="m-list-li m-mb_20">
+                            <div class="m-tick-list__div"></div>
+
+                            <div class="m-list-li__text">
+                                Бесплатно подготовим медиаплан
+                            </div>
+                        </li>
+                        <li class="m-list-li">
+                            <div class="m-tick-list__div"></div>
+
+                            <div class="m-list-li__text">Посдкажем, подойдет ли услуга вашему бизнесу</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <form data-message="Спасибо за ваше обращение, в ближайшее время мы свяжемся с вами!"
+                class="m-contact-form-block__form m-mobile__width_100" method="post" target="_blank"
+                data-typeForm="commercialApplicationsFromThePortal">
+                <div class="m-anchor-indent" id="FORM"></div>
+                <div class="input-user-box">
+                    <input autocomplete="off" class="text-sm js-form-input-clear js-mask-phone js-required-field"
+                        name="E-mail или Телефон " type="tel" />
+                    <label class="text-sm">Телефон</label>
+                </div>
+                <div class="input-user-box">
+                    <input autocomplete="off" class="text-sm js-form-input-clear js-required-field" name="Имя"
+                        type="text" />
+                    <label class="text-sm">Ваше имя</label>
+                </div>
+                <div class="form-box__how-to-call-title text-semibold">
+                    Как с вами связаться?
+                </div>
+                <div class="form-box__how-to-call">
+                    <label class="form-box__radio-lable"><input class="form-box__radio" type="radio"
+                            name="Удобное время для звонка" value="По телефону" checked />По телефону</label>
+                    <label class="form-box__radio-lable"><input class="form-box__radio" type="radio"
+                            value="В мессенджере" name="Удобное время для звонка" />В мессенджере</label>
+                </div>
+                <div class="container-centering">
+                    <button class="button__full-width button__submit button__base button-fill__red" type="submit"
+                        data-text-submit="Отправлено" data-text="Отправить заявку">
+                        Отправить заявку
+                    </button>
+                </div>
+                <p class="text-xs form-box__note">
+                    Нажимая «Отправить заявку», вы даете согласие на обработку
+                    персональных данных в соответствии с
+                    <a style="display: inline" class="link link_underline js-page-mark"
+                        href="https://blizko.ru/privacy_policy?area=page_content" target="_blank">политикой
+                        конфиденциальности</a>.
+                </p>
+                <input class="js-time" name="Отметка времени" style="display: none" type="text" />
+                <input class="js-form-url" name="URL" style="display: none" type="text" />
+                <input class="js-form-ghost-input" name="Ловец ботов" style="display: none" type="text" />
+                <input class="m-page-form__input" name="Id компании" placeholder="Id компании" style="display: none"
+                    type="text" value="{user:company_id}" />
+                <input class="m-page-form__input" name="Контекст" placeholder="Контекст" style="display: none"
+                    type="text"
+                    value="Коммерческие: Заявка со страницы Реклама в Яндекс ПромоСтраницы: Отправить заявку" />
+                <input class="m-page-form__input js-form-input-position" name="Заявка" placeholder="Якорь"
+                    style="display: none" type="text" value="Без якорей" />
+            </form>
+        </section>
+    </div>
+
+    <footer class="footer wrap-width">
+        <div class="footer__desktop">
+            <div class="footer__column">
+                <div class="footer__title text-semibold">BLIZKO для бизнеса</div>
+
+                <ul class="footer__links">
+                    <li>
+                        <a class="link text-sm footer__link js-page-mark" href="#sellers?area=footer_com">Как продавать
+                            на
+                            BLIZKO</a>
+                    </li>
+                    <li>
+                        <a class="link text-sm footer__link js-page-mark"
+                            href="#sellers/reklama/?area=footer_com">Прайс-лист</a>
+                    </li>
+                    <li>
+                        <a class="link text-sm footer__link js-page-mark"
+                            href="#sellers/create_a_website_port/?area=footer_com">Создать
+                            сайт на BLIZKO</a>
+                    </li>
+                    <li>
+                        <a class="link text-sm footer__link js-page-mark"
+                            href="#sellers/response/?area=footer_com">Отзывы
+                            наших клиентов</a>
+                    </li>
+                    <li>
+                        <a class="link text-sm footer__link js-page-mark"
+                            href="#sellers/our-cases/?area=footer_com">Наши
+                            кейсы</a>
+                    </li>
+                    <li>
+                        <a class="link text-sm footer__link js-page-mark"
+                            href="#sellers/webinar/?area=footer_com">Расписание
+                            мероприятий</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer__column">
+                <div class="footer__title text-semibold">Развитие продаж</div>
+
+                <ul class="footer__links">
+                    <li>
+                        <a class="link text-sm footer__link js-page-mark"
+                            href="#sellers/megatraffic?area=footer_com">Ведение
+                            контекстной рекламы</a>
+                    </li>
+                    <li>
+                        <a class="link text-sm footer__link js-page-mark"
+                            href="#sellers/banner/?area=footer_com">Баннерная
+                            реклама</a>
+                    </li>
+                    <li>
+                        <a class="link text-sm footer__link js-page-mark"
+                            href="#sellers/promo_page/?area=footer_com">ПромоСтатьи</a>
+                    </li>
+                    <li>
+                        <a class="link text-sm footer__link js-page-mark" href="#sellers/FAQ/?area=footer_com">Помощь по
+                            работе
+                            с BLIZKO</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer__column">
+                <div class="footer__title text-semibold">BLIZKO Маркет</div>
+
+                <ul class="footer__links">
+                    <li>
+                        <a class="link text-sm footer__link js-page-mark"
+                            href="#sellers/blizko_market?area=footer_com">Стать
+                            продавцом</a>
+                    </li>
+                    <li>
+                        <a class="link text-sm footer__link js-page-mark"
+                            href="#oferta-blizko-market/?area=footer_com">Правила
+                            сервиса</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="flex__space"></div>
+            <div class="footer__column">
+                <a class="footer__button button__sm button-fill__red button__full-width js-page-mark"
+                    href="#company_wizard/new?area=footer_com">Добавить
+                    компанию</a>
+                <a class="footer__button button__sm button-fill__black button__full-width js-page-mark"
+                    href="#sellers/reklama/valuable_visitor_z?area=footer_com">Задать
+                    вопрос о размещении</a>
+                <ul class="footer__policy">
+                    <li>
+                        <a class="link text-sm footer__link text-base" href="#terms/">Пользовательское соглашение</a>
+                    </li>
+                    <li>
+                        <a class="link text-sm footer__link text-base" href="#policy-blizko-market/">Политика
+                            конфиденциальности BLIZKO
+                            Маркет</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer_mob">
+            <div class="footer__links-group">
+                <details class="footer__details">
+                    <summary class="footer__symmary">BLIZKO для бизнеса</summary>
+                    <div class="footer__open-details">
+                        <ul class="footer__links">
+                            <li>
+                                <a class="link text-sm footer__link js-page-mark"
+                                    href="#sellers/business?area=footer_com">Развивайте
+                                    бизнес с BLIZKO</a>
+                            </li>
+                            <li>
+                                <a class="link text-sm footer__link js-page-mark"
+                                    href="#sellers/reklama/?area=footer_com">Тарифы
+                                    на размещение</a>
+                            </li>
+                            <li>
+                                <a class="link text-sm footer__link js-page-mark"
+                                    href="#sellers/response/?area=footer_com">Отзывы
+                                    наших клиентов</a>
+                            </li>
+                            <li>
+                                <a class="link text-sm footer__link js-page-mark"
+                                    href="#sellers/our-cases/?area=footer_com">Наши
+                                    кейсы</a>
+                            </li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+            <div class="footer__links-group">
+                <details class="footer__details">
+                    <summary class="footer__symmary">BLIZKO Маркет</summary>
+                    <div class="footer__open-details">
+                        <ul class="footer__links">
+                            <li>
+                                <a class="link text-sm footer__link js-page-mark"
+                                    href="#sellers/blizko_market?area=footer_com">Стать
+                                    продавцом</a>
+                            </li>
+                            <li>
+                                <a class="link text-sm footer__link js-page-mark"
+                                    href="#oferta-blizko-market/?area=footer_com">Правила
+                                    сервиса</a>
+                            </li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+            <div class="footer__links-group">
+                <details class="footer__details">
+                    <summary class="footer__symmary">Остались вопросы?</summary>
+                    <div class="footer__open-details">
+                        <p class="footer__remaining-questions-text text__basic-gray text-sm">
+                            Покажем истории успеха конкурентов в вашей нише и рассчитаем
+                            эффективность для вас!
+                        </p>
+                        <div class="footer__contacts">
+                            <a class="footer__contacts-phone link text-semibold footer__link js-page-mark"
+                                href="tel:+78887777555">8-888-7777-555</a>
+                            <p class="footer__contacts-phone-text text__basic-gray text-sm">
+                                Звонок по РФ бесплатный
+                            </p>
+                        </div>
+                    </div>
+                </details>
+            </div>
+            <div class="footer__links-group">
+                <ul>
+                    <li>
+                        <a class="link text-sm footer__link" href="#terms/">Пользовательское
+                            соглашение</a>
+                    </li>
+                    <li>
+                        <a class="link text-sm footer__link text-base" href="#policy-blizko-market/">Политика
+                            конфиденциальности BLIZKO
+                            Маркет</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- для маски телефона -->
+    <script src="https://unpkg.com/imask"></script>
+    <script src="./js/mask-phone.js"></script>
+
+    <!-- подключаем логику работы с формами -->
+    <script src="./js/marketing__form_processing.js"></script>
+    <script src="./js/page-mark.js"></script>
+    <script src="./js/uncover-block.js"></script>
+</body>

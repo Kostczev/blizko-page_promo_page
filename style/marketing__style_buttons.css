@@ -1,0 +1,482 @@
+/* #region --- Main */
+.button__full-width {
+  width: 100%;
+}
+
+.button__lg,
+.button__base,
+.button__sm,
+.button__lg_outline,
+.button__base_outline,
+.button__sm_outline,
+.button-link__lg,
+.button-link__base,
+.button-link__sm,
+.button-link__lg_outline,
+.button-link__base_outline,
+.button-link__sm_outline {
+  display: inline-block;
+  position: relative;
+  border-radius: 8px;
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+  border-width: 2px;
+  border-style: solid;
+}
+.button__lg,
+.button__base,
+.button__sm,
+.button__lg_outline,
+.button__base_outline,
+.button__sm_outline,
+.button-link__lg,
+.button-link__base,
+.button-link__sm,
+.button-link__lg_outline,
+.button-link__base_outline,
+.button-link__sm_outline {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 600;
+}
+.button__sm,
+.button-link__sm,
+.button__sm_outline,
+.button-link__sm_outline {
+  font-weight: 500;
+}
+.button-link__lg::before,
+.button-link__base::before,
+.button-link__sm::before,
+.button-link__lg_outline::before,
+.button-link__base_outline::before,
+.button-link__sm_outline::before {
+  content: "";
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  transform: rotate(-90deg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_arrow-opener.svg);
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_arrow-opener.svg);
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+.button-link__lg::before,
+.button-link__lg_outline::before {
+  top: 18px;
+  right: 8px;
+}
+.button-link__base::before,
+.button-link__base_outline::before {
+  top: 12px;
+  right: 6px;
+}
+.button-link__sm::before,
+.button-link__sm_outline::before {
+  top: 6px;
+  right: 6px;
+}
+
+.button__opened-details.text-base {
+  position: relative;
+  padding: 16px 20px 16px 52px;
+  border-radius: 16px;
+  transition: all 0.3s ease-in-out;
+}
+.button__opened-details.text-base::after {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  width: 20px;
+  height: 20px;
+  transition: all 0.3s ease-in-out;
+  background: var(--color_basic-black);
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_arrow-opener.svg);
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_arrow-opener.svg);
+}
+.button__opened-details.text-base.active::after {
+  transform: rotateX(180deg);
+}
+.button__opened-details.m-fill-colors__neutral-100:focus {
+  box-shadow: 0 0 4px 0 var(--color_effect_shadow-gray);
+}
+.button__opened-details.m-fill-colors__neutral-100:hover {
+  box-shadow: 0 0 8px 0 var(--color_effect_shadow-gray);
+}
+.button__opened-details.m-fill-colors__neutral-100:active {
+  color: var(--color_brand-red);
+}
+.button__opened-details.m-fill-colors__neutral-100:active:after {
+  background: var(--color_brand-red);
+}
+
+/* paddings height*/
+.button__lg,
+.button__lg_outline,
+.button-link__lg,
+.button-link__lg_outline {
+  padding: 18px;
+  height: 60px;
+}
+.button__base,
+.button__base_outline,
+.button-link__base,
+.button-link__base_outline {
+  padding: 12px 14px;
+  height: 48px;
+}
+.button__sm,
+.button__sm_outline,
+.button-link__sm,
+.button-link__sm_outline {
+  padding: 6px 10px;
+  height: 36px;
+}
+/* loading width */
+.button__lg.load,
+.button__lg_outline.load {
+  width: 60px;
+}
+.button__base.load,
+.button__base_outline.load {
+  width: 48px;
+}
+.button__sm.load,
+.button__sm_outline.load {
+  width: 36px;
+}
+
+/* button-link */
+.button-link__lg,
+.button-link__lg_outline {
+  padding-right: 40px;
+}
+.button-link__base,
+.button-link__base_outline {
+  padding-right: 38px;
+}
+.button-link__sm,
+.button-link__sm_outline {
+  padding-right: 32px;
+}
+
+/* button-arrow */
+.button-arrow.m-rigth {
+  transform: rotate(-90deg);
+}
+.button-arrow.m-left {
+  transform: rotate(90deg);
+}
+.button-arrow::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  transform: translateX(-50%) translateY(-50%);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_arrow-opener.svg);
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_arrow-opener.svg);
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  transition: all 0.3s ease-in-out;
+}
+.button-arrow::after {
+  content: "";
+  position: absolute;
+  transition: all 0.3s ease-in-out;
+}
+.button-arrow.m-outline::after {
+   border-style: solid;
+}
+.button-arrow:focus::after {
+  transform: scale(1.05);
+}
+.button-arrow.m-sm {
+  position: relative;
+  height: 44px;
+  width: 44px;
+  padding: 4px;
+  margin: -4px;
+}
+.button-arrow.m-sm::before {
+  height: 20px;
+  width: 20px;
+}
+.button-arrow.m-sm::after {
+   top: 4px;
+   left: 4px;
+   bottom: 4px;
+   right: 4px;
+   border-radius: 8px;
+}
+.button-arrow.m-outline.m-sm::after {
+   border-width: 2px;
+}
+
+.button-arrow.m-outline.m-red::after {
+   border-color: var(--color_brand-red);
+}
+.button-arrow.m-outline.m-red::before {
+   background: var(--color_brand-red);
+}
+.button-arrow.m-outline.m-red:hover::after {
+   border-color: var(--color_effect_hover-red);
+   box-shadow: 0 0 8px 0 var(--color_effect_glow-red-05);
+}
+.button-arrow.m-outline.m-red:hover::before {
+   background: var(--color_effect_hover-red);
+}
+.button-arrow.m-outline.m-red:active::after {
+   border-color: var(--color_effect_active-red);
+}
+.button-arrow.m-outline.m-red:active::before {
+   background: var(--color_effect_active-red);
+}
+.button-arrow.m-outline.m-red:focus::after {
+   box-shadow: 0 0 8px 0 var(--color_effect_glow-red-08);
+}
+
+.button-arrow.m-fill.m-red::after {
+   background: var(--color_brand-red);
+}
+.button-arrow.m-fill.m-red::before {
+   background: var(--color_basic-white);
+}
+.button-arrow.m-fill.m-red:hover::after {
+   color: var(--color_basic-white);
+   background: var(--color_effect_hover-red);
+   border-color: var(--color_effect_hover-red);
+   box-shadow: 0 0 8px 0 var(--color_effect_glow-red-05);
+}
+.button-arrow.m-fill.m-red:active::after {
+   background: var(--color_effect_active-red);
+}
+.button-arrow.m-fill.m-red:focus::after {
+   box-shadow: 0 0 8px 0 var(--color_effect_glow-red-08);
+}
+
+@media (max-width: 700px) {
+  .button__full-width__mobile {
+    width: 100%;
+  }
+  .button__lg,
+  .button__base,
+  .button__lg_outline,
+  .button__base_outline,
+  .button-link__lg,
+  .button-link__base,
+  .button-link__lg_outline,
+  .button-link__base_outline {
+    font-size: 16px;
+    line-height: 1;
+  }
+  .button__sm,
+  .button__sm_outline,
+  .button-link__sm,
+  .button-link__sm_outline {
+    font-size: 14px;
+    line-height: 1;
+  }
+
+  /* paddings height*/
+  .button__lg,
+  .button__lg_outline,
+  .button-link__lg,
+  .button-link__lg_outline {
+    padding: 14px 18px;
+    height: 48px;
+  }
+  .button__base,
+  .button__base_outline,
+  .button-link__base,
+  .button-link__base_outline {
+    padding: 8px 14px;
+    height: 36px;
+  }
+  .button__sm,
+  .button__sm_outline,
+  .button-link__sm,
+  .button-link__sm_outline {
+    padding: 6px 10px;
+    height: 28px;
+  }
+  /* loading width */
+  .button__lg.load,
+  .button__lg_outline.load {
+    width: 48px;
+  }
+  .button__base.load,
+  .button__base_outline.load {
+    width: 36px;
+  }
+  .button__sm.load,
+  .button__sm_outline.load {
+    width: 28px;
+  }
+  /* button-link */
+  .button-link__lg,
+  .button-link__lg_outline {
+    padding-right: 36px;
+  }
+  .button-link__base,
+  .button-link__base_outline {
+    padding-right: 34px;
+  }
+  .button-link__sm,
+  .button-link__sm_outline {
+    padding-right: 32px;
+  }
+
+  .button-link__lg::before,
+  .button-link__lg_outline::before,
+  .button-link__base::before,
+  .button-link__base_outline::before {
+    height: 16px;
+    width: 16px;
+  }
+  .button-link__sm::before,
+  .button-link__sm_outline::before {
+    height: 14px;
+    width: 14px;
+  }
+
+  .button-link__lg::before,
+  .button-link__lg_outline::before {
+    top: 14px;
+    right: 8px;
+  }
+  .button-link__base::before,
+  .button-link__base_outline::before {
+    top: 8px;
+    right: 6px;
+  }
+  .button-link__sm::before,
+  .button-link__sm_outline::before {
+    top: 7px;
+    right: 4px;
+  }
+}
+/*#endregion*/
+
+/* #region --- Colors */
+/* fill */
+.button-fill__red {
+  background: var(--color_brand-red);
+  color: var(--color_basic-white);
+  border-color: var(--color_brand-red);
+}
+.button-fill__red::before {
+  background: var(--color_basic-white);
+}
+.button-fill__red:hover {
+  color: var(--color_basic-white);
+  background: var(--color_effect_hover-red);
+  border-color: var(--color_effect_hover-red);
+  box-shadow: 0 0 8px 0 var(--color_effect_glow-red-05);
+}
+.button-fill__red:focus {
+  box-shadow: 0 0 8px 0 var(--color_effect_glow-red-08);
+}
+.button-fill__red:active {
+  background: var(--color_effect_active-red);
+}
+
+.button-fill__black {
+  background: var(--color_neutral-800);
+  color: var(--color_basic-white);
+  border-color: var(--color_neutral-800);
+}
+.button-fill__black::before {
+  background: var(--color_basic-white);
+}
+.button-fill__black:hover {
+  color: var(--color_basic-white);
+  background: var(--color_neutral-700);
+  border-color: var(--color_neutral-700);
+  box-shadow: 0 0 8px 0 var(--color_neutral-500);
+}
+.button-fill__black:focus {
+  box-shadow: 0 0 8px 0 var(--color_neutral-500);
+}
+.button-fill__black:active {
+  background: var(--color_neutral-900);
+}
+
+.button-fill__red:disabled,
+.button-fill__black:disabled {
+  opacity: 0.3;
+}
+
+/* #region outline */
+/* #region red */
+.button-outline_red {
+  border-color: var(--color_brand-red);
+  color: var(--color_brand-red);
+}
+.button-outline_red::before {
+  background: var(--color_brand-red);
+}
+.button-outline_red:hover {
+  border-color: var(--color_effect_hover-red);
+  color: var(--color_effect_hover-red);
+  box-shadow: 0 0 8px 0 var(--color_effect_glow-red-05);
+}
+.button-outline_red:hover::before {
+  background: var(--color_effect_hover-red);
+}
+.button-outline_red:focus {
+  box-shadow: 0 0 8px 0 var(--color_effect_glow-red-08);
+  /*box-shadow: 0 0 8px 0 var(--color_effect_shadow-gray);*/
+}
+.button-outline_red:active {
+  border-color: var(--color_effect_active-red);
+  color: var(--color_effect_active-red);
+}
+.button-outline_red:active::before {
+  background: var(--color_effect_active-red);
+}
+.button-outline_red:disabled,
+.button-outline_red:disabled::before {
+  opacity: 0.3;
+}
+/*#endregion*/
+
+/* #region gray */
+.button-outline_gray {
+  border-color: var(--color_basic-gray);
+  color: var(--color_basic-gray);
+}
+.button-outline_gray::before {
+  background: var(--color_basic-gray);
+}
+.button-outline_gray:hover {
+  border-color: var(--color_basic-black);
+  color: var(--color_basic-black);
+  box-shadow: 0 0 8px 0 var(--color_effect_shadow-gray);
+}
+.button-outline_gray:hover::before {
+  background: var(--color_basic-black);
+}
+.button-outline_gray:focus {
+  box-shadow: 0 0 4px 0 var(--color_effect_shadow-gray);
+}
+.button-outline_gray:active {
+  border-color: var(--color_effect_active-red);
+  color: var(--color_effect_active-red);
+}
+.button-outline_gray:active::before {
+  background: var(--color_effect_active-red);
+}
+.button-outline_gray:disabled,
+.button-outline_gray:disabled::before {
+  opacity: 0.3;
+}
+/*#endregion*/
+/*#endregion*/

@@ -1,0 +1,149 @@
+/* #region --- Forms */
+.button__submit.load {
+  border-radius: 50%;
+  border-left-color: var(--color_neutral-300);
+  border-top-color: var(--color_neutral-300);
+  background: transparent;
+  color: transparent;
+  animation: button-spin-load 3s linear infinite;
+  animation-delay: 0.2s;
+}
+@keyframes button-spin-load {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.input-user-box {
+  position: relative;
+  margin-bottom: 16px;
+}
+.input-user-box textarea {
+   resize: vertical;
+}
+.input-user-box input, .input-user-box textarea {
+  width: 100%;
+  padding: 12px 16px;
+  color: var(--color_basic-gray);
+  border: 1px solid var(--color_neutral-400);
+  border-radius: 4px;
+  background: transparent;
+}
+.input-user-box input::placeholder, .input-user-box textarea::placeholder {
+  transition: all 0.3s ease-in-out;
+  color: var(--color_basic-gray);
+  opacity: 0;
+}
+.input-user-box input:focus, .input-user-box textarea:focus {
+  border: 1px solid var(--color_neutral-800);
+}
+.input-user-box label {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  padding: 12px 16px;
+  font-size: 16px;
+  line-height: 20px;
+  border-radius: 44px;
+
+  color: var(--color_basic-black);
+  pointer-events: none;
+  transition: 0.3s;
+}
+.input-user-box input:focus::placeholder, .input-user-box textarea:focus::placeholder {
+  opacity: 1;
+}
+.input-user-box input:focus ~ label, .input-user-box textarea:focus ~ label,
+.input-user-box input:not(:placeholder-shown) ~ label, .input-user-box textarea:not(:placeholder-shown) ~ label {
+  background: var(--color_basic-white);
+  top: -8px;
+  left: 8px;
+  padding: 0 4px;
+}
+.fill-colors__neutral-100 .input-user-box input:focus ~ label, .fill-colors__neutral-100 .input-user-box textarea:focus ~ label,
+.fill-colors__neutral-100 .input-user-box input:not(:placeholder-shown) ~ label, .fill-colors__neutral-100 .input-user-box textarea:not(:placeholder-shown) ~ label {
+  background: var(--color_neutral-100);
+  top: -8px;
+  left: 8px;
+  padding: 0 4px;
+}
+.form-box__input_error {
+  border-color: var(--color_brand-red) !important;
+}
+.short-plan {
+  margin-bottom: 24px;
+}
+
+.form-box__how-to-call {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  row-gap: 0;
+  margin-bottom: 16px;
+}
+.input-user-box_error-message {
+  margin-top: 4px;
+}
+.form-box__submit-message {
+  margin-top: 12px;
+}
+.form-box__radio {
+  --s: 1em; /* control the size */
+
+  height: var(--s);
+  aspect-ratio: 1;
+  border: calc(var(--s) / 8) solid var(--color_neutral-400);
+  padding: calc(var(--s) / 8);
+  background: radial-gradient(farthest-side, var(--color_brand-red) 94%, #0000)
+    50%/0 0 no-repeat content-box;
+  border-radius: 50%;
+  outline-offset: calc(var(--s) / 10);
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  cursor: pointer;
+  font-size: inherit;
+  transition: 0.3s;
+}
+.form-box__radio:checked {
+  border-color: var(--color_brand-red);
+  background-size: 100% 100%;
+}
+.form-box__radio:focus {
+  box-shadow: 0 0 6px 0 var(--color_effect_glow-red-05);
+}
+
+.form-box__radio:disabled {
+  background: linear-gradient(var(--color_neutral-400) 0 0) 50%/100% 20%
+    no-repeat content-box;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.form-box__radio-lable {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.form-box__how-to-call-title {
+  margin-bottom: 4px;
+}
+.form-box__note {
+  margin-top: 16px;
+}
+
+.form-box__anchor {
+  pointer-events: none;
+  padding-top: 72px;
+  margin-top: -72px;
+}
+@media (max-width: 1023px) {
+  .form-box__anchor {
+    pointer-events: none;
+    padding-top: 64px;
+    margin-top: -64px;
+  }
+}
+/*#endregion*/

@@ -1,0 +1,29 @@
+:root {
+  /* brand */
+  --color_brand-red: #f20000;
+  --color_brand-orange: #ff6600;
+  --color_brand-yellow: #ffc107;
+
+  /* basic */
+  --color_basic-black: #343434;
+  --color_basic-gray: #55585e;
+  --color_basic-white: #fff;
+
+  /* effects */
+  --color_effect_hover-red: #df0000;
+  --color_effect_active-red: #cb0000;
+  --color_effect_glow-red-08: #f20000cc;
+  --color_effect_glow-red-05: #f2000080;
+  --color_effect_shadow-gray: #3434344d;
+
+  --color_neutral-900: #111827;
+  --color_neutral-800: #1f2937;
+  --color_neutral-700: #374151;
+  --color_neutral-600: #4b5563;
+  --color_neutral-500: #6b7280;
+  --color_neutral-400: #94a3b8;
+  --color_neutral-300: #cbd5e1;
+  --color_neutral-200: #e5e7eb;
+  --color_neutral-100: #f3f4f6;
+  --color_neutral-50: #f8fafc;
+}

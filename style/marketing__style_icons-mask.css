@@ -1,0 +1,149 @@
+.icons-mask {
+  mask-position: center;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+.icons-mask_color-orange {
+  background: var(--color_brand-orange);
+}
+.icons-mask_peoples {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_peoples.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_peoples.svg);
+}
+.icons-mask_beautiful-design {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_beautiful-design.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_beautiful-design.svg);
+}
+.icons-mask_analytics {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_analytics.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_analytics.svg);
+}
+.icons-mask_settings {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_settings.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_settings.svg);
+}
+.icons-mask_extensive-geolocation {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_extensive-geolocation.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_extensive-geolocation.svg);
+}
+.icons-mask_site {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_site.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_site.svg);
+}
+.icons-mask_people-search {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_people-search.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_people-search.svg);
+}
+.icons-mask_sup {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_sup.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_sup.svg);
+}
+.icons-mask_calendar {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_calendar.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_calendar.svg);
+}
+.icons-mask_cooperation {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_cooperation.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_cooperation.svg);
+}
+.icons-mask_card {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_card.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_card.svg);
+}
+.icons-mask_more-peoples {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_more-peoples.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_more-peoples.svg);
+}
+.icons-mask_save-coins {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_save-coins.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_save-coins.svg);
+}
+.icons-mask_add-peoples {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_add-peoples.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_add-peoples.svg);
+}
+.icons-mask_cart {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_cart.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_cart.svg);
+}
+.icons-mask_download {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_download.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_download.svg);
+}
+.icons-mask_growth {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_growth.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_growth.svg);
+}
+.icons-mask_target {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_target.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_target.svg);
+}
+.icons-mask_web {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_web.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_web.svg);
+}
+.icons-mask_more-boxs {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_more-boxs.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_more-boxs.svg);
+}
+.icons-mask_ru-coin {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_ru-coin.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_ru-coin.svg);
+}
+.icons-mask_dimond {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_dimond.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_dimond.svg);
+}
+.icons-mask_crown {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_crown.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_crown.svg);
+}
+.icons-mask_delivery {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_delivery.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_delivery.svg);
+}
+.icons-mask_fast {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_fast.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_fast.svg);
+}
+.icons-mask_eye {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_eye.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_eye.svg);
+}
+.icons-mask_medicine {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_medicine.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_medicine.svg);
+}
+.icons-mask_car {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_car.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_car.svg);
+}
+.icons-mask_sofa {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_sofa.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_sofa.svg);
+}
+.icons-mask_metal {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_metal.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_metal.svg);
+}
+.icons-mask_business {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_business.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_business.svg);
+}
+.icons-mask_window {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_window.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_window.svg);
+}
+.icons-mask_trowel {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_trowel.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_trowel.svg);
+}
+.icons-mask_watch {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_watch.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_watch.svg);
+}
+.icons-mask_ {
+  -webkit-mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_.svg);
+  mask-image: url(https://stblizko.ru/assets/cms_assets/m-icons_.svg);
+}

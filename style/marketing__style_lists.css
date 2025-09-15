@@ -1,0 +1,46 @@
+/* #region */
+.list-circle li {
+  position: relative;
+}
+.list-circle li::before {
+  content: "";
+  position: absolute;
+  background: var(--color_brand-orange);
+  border-radius: 50%;
+}
+.list-circle_red li::before {
+  background: var(--color_brand-red);
+}
+
+.list-circle.text-base li:not(:last-child) {
+  margin-bottom: 16px;
+}
+.list-circle.text-base li {
+  margin-left: 20px;
+}
+.list-circle.text-base li::before {
+  height: 10px;
+  width: 10px;
+  top: 5px;
+  left: -20px;
+}
+
+.list-circle.text-sm li,
+.list-circle.text-xs {
+  margin-left: 16px;
+}
+.list-circle.text-sm li:not(:last-child),
+.list-circle.text-xs li:not(:last-child) {
+  margin-bottom: 8px;
+}
+.list-circle.text-sm li::before,
+.list-circle.text-xs li::before {
+  height: 8px;
+  width: 8px;
+  top: 6px;
+  left: -16px;
+}
+.list-circle.text-xs li::before {
+  top: 3px;
+}
+/*#endregion*/
